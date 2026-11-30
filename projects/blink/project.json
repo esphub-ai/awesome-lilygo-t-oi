@@ -1,0 +1,13 @@
+{
+  "id": "dad0dee7-3115-4fc5-84b3-ae2395442765",
+  "name": "T-OI Plus Blink",
+  "description": "Blink the onboard green LED on GPIO3 every half second.",
+  "boards": [
+    "lilygo/t-oi-plus"
+  ],
+  "upstream": "https://github.com/espressif/esp-idf/blob/f5c3654a1c2d2a01f7f67def7a0dc48e691f63c0/examples/get-started/blink/main/blink_example_main.c",
+  "tags": [
+    "example"
+  ],
+  "author_id": "espressif"
+}
