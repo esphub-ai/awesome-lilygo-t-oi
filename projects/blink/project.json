@@ -1,7 +1,7 @@
 {
   "id": "dad0dee7-3115-4fc5-84b3-ae2395442765",
   "name": "T-OI Plus Blink",
-  "description": "Blink the onboard green LED on GPIO3 every half second.",
+  "description": "EspHub adaptation for LILYGO T-OI Plus based on espressif/esp-idf blink example (commit f5c3654a). Blink the onboard green LED on GPIO3 every half second.",
   "boards": [
     "lilygo/t-oi-plus"
   ],
