@@ -10,7 +10,6 @@ EspHub projects and firmware examples for LILYGO T-OI series.
 
 | Slug | Name | Boards |
 | --- | --- | --- |
-| `blink` | T-OI Plus Blink | `lilygo/t-oi-plus` |
 
 ## Return to EspHub Bootloader
 
